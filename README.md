@@ -1,5 +1,5 @@
 ### Hi there 👋
-I am a Full Stack Web Developement. One thing about me is that I also diagnose and repair Computers. I wanted to learn more about how computers work other than hardware related things, so I started to learn how to code!
+I am a Full Stack Web Developer. One thing about me is that I also diagnose and repair Computers. I wanted to learn more about how computers work other than hardware related things, so I started to learn how to code!
 
 
 - 🌱 I’m currently learning Javascript, PlayWright
